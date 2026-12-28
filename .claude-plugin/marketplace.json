@@ -4,12 +4,12 @@
     "name": "PalmWorks"
   },
   "metadata": {
-    "description": "Five made-up tester personas that use your app like real people and write you a report."
+    "description": "Claude Code plugins from PalmWorks."
   },
   "plugins": [
     {
       "name": "persona-test",
-      "source": "./",
+      "source": "./plugins/persona-test",
       "description": "Five tester personas who test your app their own way, safely, and hand back one plain report."
     }
   ]

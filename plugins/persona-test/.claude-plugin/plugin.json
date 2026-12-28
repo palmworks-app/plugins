@@ -1,12 +1,12 @@
 {
   "name": "persona-test",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Five tester personas (Gaz, Maureen, Priya, Clive and Ollie) who test your web app, Android app, code or document their own way, safely, and hand back one plain report.",
   "author": {
     "name": "PalmWorks"
   },
   "license": "MIT",
-  "repository": "https://github.com/palmworks-app/persona-test",
+  "repository": "https://github.com/palmworks-app/plugins",
   "keywords": [
     "testing",
     "qa",

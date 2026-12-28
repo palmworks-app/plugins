@@ -4,14 +4,14 @@ A small made-up pub loyalty-card app with bugs planted on purpose, plus a few tr
 
 Needs Node and Claude Code on your own computer.
 
-1. Get a copy of this repo and open a terminal in it:
+1. Get a copy of this repo and open a terminal in the plugin's folder:
 
    ```bash
-   git clone https://github.com/palmworks-app/persona-test.git
+   git clone https://github.com/palmworks-app/plugins.git
    ```
 
    ```bash
-   cd persona-test
+   cd plugins/plugins/persona-test
    ```
 
 2. Start the trap listener and leave it running:
