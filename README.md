@@ -5,6 +5,7 @@ Plugins for Claude Code, made by PalmWorks. Each one has its own folder in `plug
 | Plugin | What it does |
 |---|---|
 | [persona-test](plugins/persona-test/README.md) | Five made-up testers who use your app like real people, then give you one report of what went wrong. |
+| [stream-guest](plugins/stream-guest/README.md) | For guests on a stream: makes Claude's window the right shape and size for viewers to read, then puts it back. Windows only. |
 
 ## Install
 

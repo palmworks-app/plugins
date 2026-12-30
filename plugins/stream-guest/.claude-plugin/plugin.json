@@ -1,0 +1,7 @@
+{
+  "name": "stream-guest",
+  "version": "0.1.0",
+  "description": "Going on somebody's stream? /on-stream start makes Claude's window the right shape and its words big enough for viewers to read. /on-stream end puts it all back. Windows only.",
+  "author": { "name": "PalmWorks" },
+  "license": "MIT"
+}

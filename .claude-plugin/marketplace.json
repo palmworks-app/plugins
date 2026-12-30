@@ -11,6 +11,11 @@
       "name": "persona-test",
       "source": "./plugins/persona-test",
       "description": "Five tester personas who test your app their own way, safely, and hand back one plain report."
+    },
+    {
+      "name": "stream-guest",
+      "source": "./plugins/stream-guest",
+      "description": "For guests on a stream: shapes and zooms Claude's window so viewers can read it, then puts it back. Windows only."
     }
   ]
 }
