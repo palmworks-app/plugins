@@ -2,6 +2,8 @@
 
 For when you're a guest on somebody's stream and you're showing them Claude. One command makes Claude's window the right shape and its words big enough for viewers to read. Another puts it all back.
 
+While it's on, Claude also wears a green frog skin: a pond at night behind the chat, lime and teal speech bubbles, and "Froooging" while Claude works. The lines for files read and commands run are hidden, so viewers see only the conversation. Questions and approvals still show.
+
 You need Windows and the Claude desktop app.
 
 ## Install
@@ -24,6 +26,6 @@ Then start a new chat.
 
 ## What it does to your computer
 
-It moves and resizes Claude's own window, and presses Claude's own zoom keys (Ctrl and +, Ctrl and 0). It doesn't change Windows' settings, touch other programs, or send anything anywhere. The code is in `window.ps1` and `hooks/register.ts`.
+It moves and resizes Claude's own window, and presses Claude's own zoom keys (Ctrl and +, Ctrl and 0). The skin only changes how Claude looks. It doesn't change Windows' settings, touch other programs, or send anything anywhere. The code is in `window.ps1`, `hooks/register.tsx` and `hooks/frog.ts`..
 
 It fits a box of 922 by 606 on a 1920 by 1080 stream. For another shape, change `BoxWide` and `BoxTall` at the top of `window.ps1`.

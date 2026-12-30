@@ -1,7 +1,8 @@
 {
   "name": "stream-guest",
-  "version": "0.1.0",
-  "description": "Going on somebody's stream? /on-stream start makes Claude's window the right shape and its words big enough for viewers to read. /on-stream end puts it all back. Windows only.",
+  "version": "0.2.0",
+  "description": "Going on somebody's stream? /on-stream start makes Claude's window the right shape and its words big enough for viewers to read, and puts on a green frog skin. /on-stream end puts it all back. Windows only.",
   "author": { "name": "PalmWorks" },
-  "license": "MIT"
+  "license": "MIT",
+  "types": "./types/index.d.ts"
 }
